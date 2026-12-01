@@ -42,8 +42,5 @@ nav:
       - pamflow: analisis/pamflow.md
       - Anotación de pasivos: analisis/anotacion-pasivos.md
       - Validaciones manuales: analisis/validaciones.md
-  - Datos:
-      - Hoja de ruta - Sonidos y SiB: datos/hoja-ruta-sonidos-sib.md
-      - Hoja de ruta - Pasivos y CSA: datos/hoja-ruta-pasivos-csa.md
-      - Sistematización de datos PAM: datos/sistematizacion-pam.md
-      - Publicación en repositorios: datos/publicacion-repositorios.md
+  - Sistematización:
+      - Proceso de sistematización: sistematizacion/proceso-sistematizacion.md

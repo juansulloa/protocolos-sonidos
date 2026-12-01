@@ -26,12 +26,6 @@ Este sitio centraliza los protocolos del equipo para el monitoreo acústico pasi
 - [Tutorial y documentación de pamflow](analisis/pamflow.md) \*
 - [Protocolo de anotación de pasivos](analisis/anotacion-pasivos.md) \*
 
-## Gestión de datos
+## Sistematización
 
-!!! warning "En construcción"
-    Esta sección se encuentra en elaboración y su contenido puede cambiar.
-
-- [Hoja de ruta: Sonidos y SiB Colombia](datos/hoja-ruta-sonidos-sib.md) \*
-- [Hoja de ruta: Pasivos y CSA](datos/hoja-ruta-pasivos-csa.md) \*
-- [Sistematización de datos PAM](datos/sistematizacion-pam.md) \*
-- [Publicación de datos de monitoreo acústico en repositorios nacionales e internacionales](datos/publicacion-repositorios.md) \*
+- [Proceso de sistematización](sistematizacion/proceso-sistematizacion.md) \*
