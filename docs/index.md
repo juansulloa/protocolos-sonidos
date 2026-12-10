@@ -23,7 +23,7 @@ Este sitio centraliza los protocolos del equipo para el monitoreo acústico pasi
 ## Análisis de datos
 
 - [Proceso de análisis para proyectos](analisis/proceso-analisis.md)
-- [Tutorial y documentación de pamflow]([analisis/pamflow.md](https://pamflow.readthedocs.io/en/stable/))
+- [Tutorial y documentación de pamflow](https://pamflow.readthedocs.io/en/stable/)
 - [Protocolo de anotación de pasivos](analisis/anotacion-pasivos.md) \*
 
 ## Sistematización
