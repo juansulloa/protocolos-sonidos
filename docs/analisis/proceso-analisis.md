@@ -5,7 +5,7 @@
 - [ ] **Completar la ficha de campo: [field deployments sheet](https://doi.org/10.5281/zenodo.16922848).** Se pueden agregar columnas adicionales según el proyecto, pero no modificar las existentes. Para un listado de mínimos, [ver documentación](https://pamflow.readthedocs.io/en/latest/data_standardization/data_exchange_format.html).
 
     !!! important
-        Los nombres de los deploymentID deben seguir la convención `CODIGOGRABADORA-LOCATIONID-DEPLOYMENTSGROUP`.
+        Los nombres de los deploymentID deben seguir la convención `DEPLOYMENTSGROUP-LOCATIONID-CODIGOGRABADORA`.
 
 - [ ] **Revisar manualmente los archivos de audio colectados: primeros y últimos archivos**
 Eliminar el contenido que se encuentre fuera del periodo de muestreo. Esto incluye cualquier audio no deseado, como voces de personas que estuvieron en la instalación o ruidos provenientes del sensor. Eliminar archivos generados al configurar la grabadora con fechas de 1970 o 2106.
