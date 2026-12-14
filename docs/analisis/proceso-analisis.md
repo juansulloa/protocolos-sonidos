@@ -2,7 +2,7 @@
 
 ## 🗂️ Paso 1. Preparar datos
 
-- [ ] **Completar la ficha de campo: [field deployments sheet](https://doi.org/10.5281/zenodo.16922848).** Se pueden agregar columnas adicionales según el proyecto, pero no modificar las existentes. Para un listado de mínimos, [ver documentación](https://pamflow.readthedocs.io/en/latest/data_standardization/data_exchange_format.html).
+- [ ] **Completar la ficha de campo: [field deployments sheet](https://docs.google.com/spreadsheets/d/1OiB5aQlcCRXnAzDTBycoFJIwwW5RWaeE/edit?usp=sharing&ouid=104313636958834823713&rtpof=true&sd=true).** Se pueden agregar columnas adicionales según el proyecto, pero no modificar las existentes.
 
     !!! important
         - deploymentID: convención `DEPLOYMENTSGROUP-LOCATIONID-CODIGOGRABADORA`.
