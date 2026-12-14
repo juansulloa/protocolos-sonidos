@@ -43,5 +43,6 @@ nav:
       - Anotación de pasivos: analisis/anotacion-pasivos.md
       - Validaciones manuales: analisis/validaciones.md
   - Sistematización:
-      - Proceso de sistematización: sistematizacion/proceso-sistematizacion.md
+      - SiB Colombia: sistematizacion/sib-colombia.md
+      - CSA: sistematizacion/csa.md
   - Pendientes: pendientes.md

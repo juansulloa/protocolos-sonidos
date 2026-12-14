@@ -28,4 +28,5 @@ Este sitio centraliza los protocolos del equipo para el monitoreo acústico pasi
 
 ## Sistematización
 
-- [Proceso de sistematización](sistematizacion/proceso-sistematizacion.md) \*
+- [Sistematización SiB Colombia](sistematizacion/sib-colombia.md) \*
+- [Sistematización CSA](sistematizacion/csa.md) \*
