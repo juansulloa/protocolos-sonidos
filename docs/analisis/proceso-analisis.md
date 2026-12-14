@@ -50,7 +50,4 @@ Eliminar el contenido que se encuentre fuera del periodo de muestreo. Esto inclu
 
 ## 📤 Paso 4. Sistematizar información de análisis
 
-Ver los procesos de sistematización:
-
-- [SiB Colombia](../sistematizacion/sib-colombia.md)
-- [CSA](../sistematizacion/csa.md)
+Ver el [Proceso de sistematización](../sistematizacion/proceso-sistematizacion.md).
