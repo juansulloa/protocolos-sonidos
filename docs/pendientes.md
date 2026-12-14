@@ -6,7 +6,7 @@ Lista de temas discutidos sobre los protocolos y las herramientas. Marcar cada u
 
 - [x] **Diligenciamiento de la FDS:** ampliar `locationName` para incluir país, departamento, municipio y sector o parcela, según los requerimientos de migración de la CSA ([Proceso de análisis](analisis/proceso-analisis.md)).
 - [x] **Número de catálogo:** registrar en `deploymentComments` con la estructura `catalogNumber:IAvH-CSA-NUMBER` ([Proceso de análisis](analisis/proceso-analisis.md)).
-- [ ] **Field deployments sheet:** sacar una versión con control de contenido para evitar errores en el uso de puntos y comas en coordenadas y en el diligenciamiento de fechas y horas.
+- [x] **Field deployments sheet:** sacar una versión con control de contenido para evitar errores en el uso de puntos y comas en coordenadas y en el diligenciamiento de fechas y horas.
 
 ## 📊 Análisis
 
