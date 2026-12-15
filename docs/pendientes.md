@@ -11,11 +11,11 @@ Lista de temas discutidos sobre los protocolos y las herramientas. Marcar cada u
 ## 📊 Análisis
 
 - [ ] **`rename_audio_files`:** definir su incorporación en `pamflow_gui`.
-- [ ] **`observationID`:** ajustar su generación en pamflow para garantizar unicidad entre temporadas. Estructura propuesta: `OBS-deploymentGroups-NUMBER`.
+- [x] **`observationID`:** ajustar su generación en pamflow para garantizar unicidad entre temporadas. Estructura propuesta: `OBS-deploymentGroups-NUMBER`. -> Ajustado den versión de desarrollo pamflow 1.3.0.dev0
 - [ ] **Anotaciones manuales:** definir cómo incorporar anotaciones provenientes de Raven o Spectrolipi a `observations.csv`.
 - [ ] **CSA-flow:** integrar y mejorar los códigos y scripts existentes en flujos de trabajo menos fragmentados y más reproducibles.
 
 ## 📤 Sistematización
 
-- [ ] **Exportación pamDP → camtrapDP:** desarrollar la exportación de `deployments`, `media` y `observations`, independientemente de cómo se generen los datos, para facilitar su publicación en SiB Colombia.
+- [x] **Exportación pamDP → camtrapDP:** desarrollar la exportación de `deployments`, `media` y `observations`, independientemente de cómo se generen los datos, para facilitar su publicación en SiB Colombia. -> Ajustado den versión de desarrollo pamflow 1.3.0.dev0
 - [ ] **Timestamp en Audita:** ajustar el formato a ISO 8601 para permitir la incorporación directa de anotaciones en SiB Colombia.
